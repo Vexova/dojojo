@@ -1,4 +1,4 @@
-# DOJO
+# DOJOJO
 
 A karate learning platform for beginners.
 
