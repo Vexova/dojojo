@@ -3,6 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 import courses
 import lessons
+import phrases
 import quizzes
 import speech
 
@@ -17,6 +18,7 @@ app.add_middleware(
 
 app.include_router(courses.router)
 app.include_router(lessons.router)
+app.include_router(phrases.router)
 app.include_router(quizzes.router)
 app.include_router(speech.router)
 
