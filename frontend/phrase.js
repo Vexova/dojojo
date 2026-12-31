@@ -13,8 +13,9 @@ async function showMeaning(text) {
   if (!response.ok) {
     throw new Error("Could not analyze the phrase");
   }
-  const { status, term } = await response.json();
+  const { status, term, context } = await response.json();
   document.getElementById("certainty").textContent = LABELS[status];
+  document.getElementById("context").textContent = context ?? "";
   document.getElementById("meaning").textContent =
     term === null ? "" : `${term.romaji} = ${term.english}`;
 }
@@ -22,4 +23,5 @@ async function showMeaning(text) {
 function clearMeaning() {
   document.getElementById("certainty").textContent = "";
   document.getElementById("meaning").textContent = "";
+  document.getElementById("context").textContent = "";
 }
