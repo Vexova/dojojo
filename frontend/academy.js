@@ -27,8 +27,16 @@ function speak(japanese) {
 async function showCourses() {
   const { courses } = await getJSON("/courses");
   const parts = [];
+  const passed = loadList("passed");
+  let foundNext = false;
   for (const course of courses) {
-    parts.push(make("h1", course.title));
+    const lessons = course.modules.flatMap((module) => module.lessons);
+    const done = lessons.filter((lesson) => passed.includes(lesson.id)).length;
+    parts.push(
+      make("h1", course.title),
+      make("p", `${done} of ${lessons.length} lessons passed`),
+      make("progress", "", { value: done, max: lessons.length, ariaLabel: "Course progress" }),
+    );
     for (const module of course.modules) {
       parts.push(make("h2", module.title));
       const list = make("ul", "", { className: "lessons" });
@@ -38,6 +46,12 @@ async function showCourses() {
           make("strong", lesson.title),
           make("span", `${lesson.term_ids.length} terms`, { className: "soft" }),
         );
+        if (passed.includes(lesson.id)) {
+          link.append(make("span", "Passed", { className: "badge" }));
+        } else if (!foundNext) {
+          foundNext = true;
+          link.append(make("span", "Up next", { className: "badge next" }));
+        }
         const item = make("li");
         item.append(link);
         list.append(item);
@@ -73,6 +87,7 @@ async function showLesson(lessonId) {
   if (lesson.terms.some((term) => !term.verified)) {
     parts.push(make("p", "These terms come from published glossaries and have not been checked by an instructor yet. The audio is a computer voice.", { className: "soft" }));
   }
+  parts.push(await makeQuiz(lessonId));
   page.replaceChildren(...parts);
 }
 
