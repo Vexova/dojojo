@@ -1,7 +1,2 @@
 fastapi
 uvicorn
-pytest
-httpx
-python-multipart
-faster-whisper==1.2.1
-av<17
