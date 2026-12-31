@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000";
+// API_URL comes from config.js
 const MAX_SECONDS = 10;
 
 const permission = document.getElementById("permission");

@@ -1,0 +1,88 @@
+:root {
+  --paper: #f6f7f5;
+  --ink: #1c2333;
+  --soft: #5a6275;
+  --line: #d5d9e0;
+  --indigo: #2b3f87;
+  --japanese: "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--ink);
+}
+
+header a { color: white; padding: 0.4rem 0; text-decoration: none; }
+header a:hover { text-decoration: underline; }
+header a[aria-current] { box-shadow: 0 3px 0 white; }
+header .brand { margin-right: auto; font-size: 1.25rem; font-weight: 700; }
+
+main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+
+h1 { margin: 0 0 0.5rem; font-size: 2.25rem; line-height: 1.15; }
+h2 { margin: 2rem 0 0.75rem; font-size: 1.25rem; }
+.soft { color: var(--soft); }
+
+a { color: var(--indigo); }
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid #e0a21b;
+  outline-offset: 2px;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--indigo);
+  border-radius: 4px;
+  background: var(--indigo);
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.quiet { background: transparent; color: var(--indigo); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.lessons { margin: 0; padding: 0; list-style: none; }
+.lessons a {
+  display: block;
+  margin-bottom: 0.75rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  background: white;
+  color: inherit;
+  text-decoration: none;
+}
+.lessons a:hover { border-color: var(--indigo); }
+.lessons strong { display: block; font-size: 1.125rem; }
+
+.term {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 1rem;
+  align-items: center;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--line);
+}
+.term .japanese { font: 2.25rem/1.2 var(--japanese); }
+.term .meaning { grid-column: 1; }
+.term button { grid-column: 2; grid-row: 1 / span 2; }
+
+.tip { margin-top: 1.5rem; padding: 1rem 1.25rem; background: #e6eaf5; }
+
+#result { margin: 1rem 0 0; font: 2.5rem/1.2 var(--japanese); }
+#meaning { margin: 0.25rem 0; font-size: 1.25rem; font-weight: 600; }
+audio { width: 100%; }
