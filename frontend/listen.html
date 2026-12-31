@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DOJO Listen</title>
+</head>
+<body>
+  <h1>DOJO Listen</h1>
+  <p>Record or upload one short command.</p>
+
+  <label>
+    <input type="checkbox" id="permission">
+    Everyone in this recording has given permission.
+  </label>
+
+  <p>
+    <button id="record" disabled>Start recording</button>
+    <button id="stop" disabled>Stop</button>
+  </p>
+
+  <p>
+    <label>Or choose an audio file:
+      <input type="file" id="file" accept="audio/*" disabled>
+    </label>
+  </p>
+
+  <p id="status" role="status">Tick the box to begin.</p>
+  <audio id="player" controls hidden></audio>
+
+  <script src="listen.js"></script>
+</body>
+</html>
