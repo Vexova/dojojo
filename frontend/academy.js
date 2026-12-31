@@ -1,12 +1,6 @@
 const page = document.getElementById("page");
 
-// Make one HTML element with text and settings.
-function make(tag, text = "", settings = {}) {
-  const element = document.createElement(tag);
-  element.textContent = text;
-  Object.assign(element, settings);
-  return element;
-}
+// make, speak and makeSaveButton come from common.js
 
 async function getJSON(path) {
   const response = await fetch(`${API_URL}${path}`);
@@ -16,14 +10,7 @@ async function getJSON(path) {
   return response.json();
 }
 
-function speak(japanese) {
-  const speech = new SpeechSynthesisUtterance(japanese);
-  speech.lang = "ja-JP";
-  speech.rate = 0.8;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(speech);
-}
-
+// Show every course with its progress.
 async function showCourses() {
   const { courses } = await getJSON("/courses");
   const parts = [];
@@ -67,10 +54,12 @@ function makeTerm(term) {
   const button = make("button", "Play", { className: "quiet" });
   button.setAttribute("aria-label", `Play ${term.romaji}`);
   button.addEventListener("click", () => speak(term.reading));
+  const actions = make("div", "", { className: "actions" });
+  actions.append(button, makeSaveButton({ heard: term.reading, status: "match", term, context: null, note: "" }));
   row.append(
     make("span", term.japanese, { className: "japanese", lang: "ja" }),
     make("span", `${term.romaji} = ${term.english}`, { className: "meaning" }),
-    button,
+    actions,
   );
   return row;
 }

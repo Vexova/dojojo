@@ -79,7 +79,8 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
 }
 .term .japanese { font: 2.25rem/1.2 var(--japanese); }
 .term .meaning { grid-column: 1; }
-.term button { grid-column: 2; grid-row: 1 / span 2; }
+.term .actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 0.5rem; grid-column: 2; grid-row: 1 / span 2; }
+.term input { width: 100%; min-height: 2.75rem; padding: 0.5rem; border: 1px solid var(--soft); font: inherit; }
 
 .tip { margin-top: 1.5rem; padding: 1rem 1.25rem; background: #e6eaf5; }
 

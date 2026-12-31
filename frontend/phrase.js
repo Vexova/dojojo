@@ -18,10 +18,13 @@ async function showMeaning(text) {
   document.getElementById("context").textContent = context ?? "";
   document.getElementById("meaning").textContent =
     term === null ? "" : `${term.romaji} = ${term.english}`;
+  document.getElementById("save").replaceChildren(
+    makeSaveButton({ heard: text, status, term, context, note: "" }),
+  );
 }
 
 function clearMeaning() {
-  document.getElementById("certainty").textContent = "";
-  document.getElementById("meaning").textContent = "";
-  document.getElementById("context").textContent = "";
+  for (const id of ["certainty", "context", "meaning", "save"]) {
+    document.getElementById(id).replaceChildren();
+  }
 }
