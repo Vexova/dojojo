@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "berkeley": "https://karate.studentorg.berkeley.edu/resources/glossary",
+    "stanford": "https://karate.groups.stanford.edu/resources/other-karate-terms/commands-and-phrases",
+    "unc": "https://shotokankarate.web.unc.edu/terminology",
+    "kanzenki": "https://garenewing.co.uk/kanzenki/word_list.php"
+  },
+  "terms": [
+    {"id": "seiza", "japanese": "正座", "reading": "せいざ", "romaji": "seiza", "english": "Kneel / sit formally", "context": "opening_closing", "variants": [], "sources": ["berkeley", "stanford"], "verified": false},
+    {"id": "mokuso", "japanese": "黙想", "reading": "もくそう", "romaji": "mokuso", "english": "Quiet meditation", "context": "opening_closing", "variants": ["mokusou", "mokusoh"], "sources": ["berkeley", "stanford"], "verified": false},
+    {"id": "shomen-ni-rei", "japanese": "正面に礼", "reading": "しょうめんにれい", "romaji": "shomen ni rei", "english": "Bow to the front of the dojo", "context": "opening_closing", "variants": ["shoumen ni rei"], "sources": ["berkeley", "kanzenki"], "verified": false},
+    {"id": "sensei-ni-rei", "japanese": "先生に礼", "reading": "せんせいにれい", "romaji": "sensei ni rei", "english": "Bow to the teacher", "context": "opening_closing", "variants": [], "sources": ["berkeley", "unc"], "verified": false},
+    {"id": "otagai-ni-rei", "japanese": "お互いに礼", "reading": "おたがいにれい", "romaji": "otagai ni rei", "english": "Bow to each other", "context": "opening_closing", "variants": [], "sources": ["stanford", "kanzenki"], "verified": false},
+    {"id": "rei", "japanese": "礼", "reading": "れい", "romaji": "rei", "english": "Bow", "context": "etiquette", "variants": [], "sources": ["berkeley", "stanford"], "verified": false},
+    {"id": "yoi", "japanese": "用意", "reading": "ようい", "romaji": "yoi", "english": "Get ready", "context": "training", "variants": ["yoh-i", "youi"], "sources": ["berkeley", "stanford"], "verified": false},
+    {"id": "hajime", "japanese": "始め", "reading": "はじめ", "romaji": "hajime", "english": "Begin", "context": "training", "variants": [], "sources": ["berkeley", "stanford"], "verified": false},
+    {"id": "yame", "japanese": "止め", "reading": "やめ", "romaji": "yame", "english": "Stop", "context": "training", "variants": [], "sources": ["berkeley", "stanford"], "verified": false},
+    {"id": "mawatte", "japanese": "回って", "reading": "まわって", "romaji": "mawatte", "english": "Turn around", "context": "training", "variants": ["mawate", "maware"], "sources": ["stanford", "kanzenki"], "verified": false}
+  ]
+}

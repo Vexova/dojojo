@@ -1,0 +1,30 @@
+{
+  "courses": [
+    {
+      "id": "first-class",
+      "title": "Before Your First Class",
+      "modules": [
+        {
+          "id": "class-commands",
+          "title": "Commands You Will Hear",
+          "lessons": [
+            {
+              "id": "start-and-stop",
+              "title": "Starting, Stopping and Turning",
+              "intro": "These short commands tell you when to get ready, move, stop and turn.",
+              "term_ids": ["yoi", "hajime", "yame", "mawatte"],
+              "tip": "If you miss a command, watch what the senior students do."
+            },
+            {
+              "id": "opening-and-closing",
+              "title": "Opening and Closing Class",
+              "intro": "Many dojos begin and end class with kneeling, quiet meditation and bows.",
+              "term_ids": ["seiza", "mokuso", "rei", "shomen-ni-rei", "sensei-ni-rei", "otagai-ni-rei"],
+              "tip": "The order and the bows used vary between dojos, so follow your instructor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
