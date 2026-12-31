@@ -5,15 +5,7 @@ const LABELS = {
 };
 
 async function showMeaning(text) {
-  const response = await fetch(`${API_URL}/phrases/analyze`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ text }),
-  });
-  if (!response.ok) {
-    throw new Error("Could not analyze the phrase");
-  }
-  const { status, term, context } = await response.json();
+  const { status, term, context } = await callAPI("/phrases/analyze", { text });
   document.getElementById("certainty").textContent = LABELS[status];
   document.getElementById("context").textContent = context ?? "";
   document.getElementById("meaning").textContent =

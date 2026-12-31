@@ -69,6 +69,10 @@ function stopRecording() {
 }
 
 async function sendClip() {
+  if (API_URL === null) {
+    statusText.textContent = "Speech recognition is not online yet. It is coming soon.";
+    return;
+  }
   sending = true;
   updateButtons();
   resultText.textContent = "";

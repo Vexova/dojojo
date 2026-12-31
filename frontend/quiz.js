@@ -39,15 +39,7 @@ async function makeQuiz(lessonId) {
       answers[questionId] = Number(option);
     }
     try {
-      const response = await fetch(`${API_URL}/quiz/submit`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ lesson_id: lessonId, answers }),
-      });
-      if (!response.ok) {
-        throw new Error("The quiz could not be scored");
-      }
-      const grade = await response.json();
+      const grade = await callAPI("/quiz/submit", { lesson_id: lessonId, answers });
       showFeedback(form, grade.results);
       summary.textContent = `You got ${grade.score} of ${grade.total}. `;
       if (!grade.passed) {
@@ -58,7 +50,7 @@ async function makeQuiz(lessonId) {
         summary.textContent += "Lesson passed, but this browser could not save it.";
       }
     } catch (error) {
-      summary.textContent = "Could not check your answers. Is the backend running?";
+      summary.textContent = "Could not check your answers. Please try again.";
     }
     button.disabled = false;
   });

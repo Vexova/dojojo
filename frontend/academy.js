@@ -3,11 +3,7 @@ const page = document.getElementById("page");
 // make, speak and makeSaveButton come from common.js
 
 async function getJSON(path) {
-  const response = await fetch(`${API_URL}${path}`);
-  if (!response.ok) {
-    throw new Error((await response.json()).detail);
-  }
-  return response.json();
+  return callAPI(path);
 }
 
 // Show every course with its progress.
@@ -87,7 +83,7 @@ async function showPage() {
   } catch (error) {
     page.replaceChildren(
       make("h1", "This page could not load"),
-      make("p", `${error.message}. Check that the backend is running, then refresh.`),
+      make("p", `${error.message}. Try refreshing the page.`),
       make("a", "All lessons", { href: "#" }),
     );
   }
