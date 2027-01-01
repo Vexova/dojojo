@@ -10,7 +10,7 @@ def analyze(text):
 
 
 def test_phrases_lists_all_terms():
-    assert len(client.get("/phrases").json()["terms"]) == 10
+    assert len(client.get("/phrases").json()["terms"]) == 34
 
 
 def test_known_phrase():
@@ -20,7 +20,7 @@ def test_known_phrase():
 
 
 def test_unknown_phrase():
-    result = analyze("ありがとうございます").json()
+    result = analyze("さようなら").json()
     assert result["status"] == "unknown"
     assert result["term"] is None
 

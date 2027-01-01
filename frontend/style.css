@@ -1,74 +1,117 @@
 :root {
-  --paper: #f6f7f5;
-  --ink: #1c2333;
-  --soft: #5a6275;
-  --line: #d5d9e0;
-  --indigo: #2b3f87;
-  --japanese: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --gi: #fcfdfb;
+  --rush: #cbd2a6;
+  --rush-line: #bcc494;
+  --cloth: #1d3a33;
+  --ink: #15211e;
+  --soft: #4d5b56;
+  --line: #d3dacb;
+  --belt-red: #ab2218;
+  --display: "Dela Gothic One", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --body: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
+  /* Thin lines, like the woven rush on a tatami mat. */
+  --weave: repeating-linear-gradient(0deg, transparent 0 3px, var(--rush-line) 3px 4px);
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  background: var(--paper);
+  overflow-x: clip;
+  background: var(--gi);
   color: var(--ink);
-  font: 1.0625rem/1.6 "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  font: 400 1.0625rem/1.65 var(--body);
 }
 
 header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem 1.5rem;
-  padding: 1rem 1.25rem;
-  background: var(--ink);
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem max(1.25rem, calc((100vw - 64rem) / 2));
+  background: var(--cloth);
 }
+header a { padding: 0.5rem 0; color: white; text-decoration: none; }
+header a:hover { text-decoration: underline; text-underline-offset: 0.3em; }
+header a[aria-current] { box-shadow: 0 3px 0 var(--rush); }
+header .brand { margin-right: auto; font: 1.375rem/1.2 var(--display); }
 
-header a { color: white; padding: 0.4rem 0; text-decoration: none; }
-header a:hover { text-decoration: underline; }
-header a[aria-current] { box-shadow: 0 3px 0 white; }
-header .brand { margin-right: auto; font-size: 1.25rem; font-weight: 700; }
+main { max-width: 66.5rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+main.narrow { max-width: 46rem; }
 
-main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+footer { padding: 1.5rem 1.25rem; border-top: 1px solid var(--line); color: var(--soft); text-align: center; }
 
-h1 { margin: 0 0 0.5rem; font-size: 2.25rem; line-height: 1.15; }
-h2 { margin: 2rem 0 0.75rem; font-size: 1.25rem; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.2; text-wrap: balance; }
+h1 { margin: 0 0 0.75rem; font-size: clamp(1.9rem, 5vw, 2.75rem); }
+h2 { margin: 2.5rem 0 1rem; font-size: 1.375rem; }
+p { max-width: 65ch; }
 .soft { color: var(--soft); }
+.japanese { font-family: var(--display); line-height: 1.2; }
 
-a { color: var(--indigo); }
+a { color: var(--cloth); }
 a:focus-visible, button:focus-visible, input:focus-visible {
-  outline: 3px solid #e0a21b;
-  outline-offset: 2px;
+  outline: 3px solid var(--belt-red);
+  outline-offset: 3px;
 }
 
 button {
   min-height: 2.75rem;
-  padding: 0.5rem 1.1rem;
-  border: 2px solid var(--indigo);
-  border-radius: 4px;
-  background: var(--indigo);
+  padding: 0.5rem 1.15rem;
+  border: 2px solid var(--cloth);
+  border-radius: 2px;
+  background: var(--cloth);
   color: white;
-  font: inherit;
-  font-weight: 600;
+  font: 700 1rem/1.3 var(--body);
   cursor: pointer;
 }
-button.quiet { background: transparent; color: var(--indigo); }
-button:disabled { opacity: 0.45; cursor: not-allowed; }
+button:hover:not(:disabled) { background: #10251f; }
+button.quiet { background: transparent; color: var(--cloth); }
+button.quiet:hover:not(:disabled) { background: var(--rush); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
-.lessons { margin: 0; padding: 0; list-style: none; }
-.lessons a {
-  display: block;
-  margin-bottom: 0.75rem;
-  padding: 1rem 1.25rem;
-  border: 1px solid var(--line);
-  background: white;
-  color: inherit;
+/* Home: a command called across the dojo floor */
+.floor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  margin: -2.5rem calc(50% - 50vw) 0;
+  padding: 3rem max(1.25rem, calc((100vw - 64rem) / 2));
+  border-bottom: 14px solid var(--cloth);
+  background: var(--weave) var(--rush);
+}
+.floor h1 { font-size: clamp(2rem, 4.6vw, 3.25rem); }
+.call { text-align: center; }
+.call .japanese { min-height: 1.2em; font-size: clamp(3.5rem, 12vw, 8rem); white-space: nowrap; }
+.call .japanese.long { font-size: clamp(2.5rem, 6.5vw, 4.25rem); }
+.call .answer { min-height: 1.65em; margin: 0.5rem auto 1rem; font-size: 1.25rem; font-weight: 700; }
+.call .buttons { justify-content: center; }
+
+/* A white belt that gains a stripe for each lesson passed */
+.progress { padding-top: 2.5rem; }
+.progress h2 { margin: 0 0 0.25rem; }
+.belt { display: block; width: 100%; height: auto; margin-top: 1rem; }
+
+/* Lessons are laid out like mats, with cloth along the long edges */
+.mats { display: grid; grid-template-columns: 3fr 2fr; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.mats.flip { grid-template-columns: 2fr 3fr; }
+.mats a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 10rem;
+  padding: 1.25rem 1.5rem;
+  border-block: 12px solid var(--cloth);
+  background: var(--weave) var(--rush);
+  color: var(--ink);
   text-decoration: none;
 }
-.lessons a:hover { border-color: var(--indigo); }
-.lessons strong { display: block; font-size: 1.125rem; }
+.mats a:hover { background: var(--rush); }
+.mats strong { font: 1.25rem/1.3 var(--display); }
+.mats .state { margin-top: auto; padding-top: 1rem; font-weight: 700; }
 
+/* Terms */
 .term {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -77,25 +120,48 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
   padding: 1.25rem 0;
   border-top: 1px solid var(--line);
 }
-.term .japanese { font: 2.25rem/1.2 var(--japanese); }
+.term .japanese { font-size: clamp(1.75rem, 6vw, 2.5rem); }
 .term .meaning { grid-column: 1; }
 .term .actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 0.5rem; grid-column: 2; grid-row: 1 / span 2; }
 .term input { width: 100%; min-height: 2.75rem; padding: 0.5rem; border: 1px solid var(--soft); font: inherit; }
+.tip { margin-top: 1.5rem; padding: 1rem 1.25rem; border-block: 6px solid var(--cloth); background: var(--rush); }
 
-.tip { margin-top: 1.5rem; padding: 1rem 1.25rem; background: #e6eaf5; }
+/* Quiz */
+.quiz { margin-top: 2.5rem; border-top: 3px solid var(--cloth); }
+.quiz fieldset { margin: 0 0 1.75rem; padding: 0; border: 0; }
+.quiz legend { margin-bottom: 0.5rem; padding: 0; font-weight: 700; }
+.quiz label { display: block; padding: 0.45rem 0; cursor: pointer; }
+input[type="radio"], input[type="checkbox"] { width: 1.15rem; height: 1.15rem; margin: 0 0.35rem 0 0; accent-color: var(--cloth); vertical-align: -0.15em; }
+.feedback { margin: 0.25rem 0 0; color: #20603f; font-weight: 700; }
+.feedback.wrong { color: var(--belt-red); }
+.summary { font-size: 1.25rem; font-weight: 700; }
 
-#result { margin: 1rem 0 0; font: 2.5rem/1.2 var(--japanese); }
-#meaning { margin: 0.25rem 0; font-size: 1.25rem; font-weight: 600; }
+/* Practice */
+.drill { padding: 1.5rem; border-block: 12px solid var(--cloth); background: var(--weave) var(--rush); }
+.drill .prompt { min-height: 6rem; display: grid; place-items: center; text-align: center; }
+.drill .prompt .japanese { font-size: clamp(2rem, 8vw, 4rem); }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 1rem; }
+.choices button { min-height: 3.5rem; border-color: var(--cloth); background: var(--gi); color: var(--ink); }
+.choices button:hover:not(:disabled) { background: white; }
+.choices button:disabled { opacity: 1; }
+.choices .right { background: #20603f; color: white; }
+.choices .missed { background: var(--belt-red); color: white; }
+.drill .next { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 4rem; margin-top: 1rem; }
+.drill .next p { margin: 0; font-weight: 700; }
+
+/* Listen */
+.recorder { margin: 1.5rem 0; padding: 2rem 1.5rem; border-block: 12px solid var(--cloth); background: var(--weave) var(--rush); text-align: center; }
+.recorder .buttons { justify-content: center; }
+.recorder p { margin-inline: auto; }
+#record { border-color: var(--belt-red); background: var(--belt-red); }
+#record:hover:not(:disabled) { background: #8a1a12; }
+#status { font-weight: 700; }
+#result { margin: 1.5rem 0 0; font: clamp(2.25rem, 9vw, 4rem)/1.2 var(--display); }
+#meaning { margin: 0.25rem 0; font-size: 1.375rem; font-weight: 700; }
 audio { width: 100%; }
 
-progress { width: 100%; height: 0.75rem; accent-color: var(--indigo); }
-.badge { float: right; color: #22663f; font-weight: 600; }
-.badge.next { color: var(--indigo); }
-
-.quiz { margin-top: 2.5rem; border-top: 3px solid var(--ink); }
-.quiz fieldset { margin: 0 0 1.5rem; padding: 0; border: 0; }
-.quiz legend { margin-bottom: 0.5rem; padding: 0; font-weight: 600; }
-.quiz label { display: block; padding: 0.4rem 0; cursor: pointer; }
-.feedback { margin: 0.25rem 0 0; color: #22663f; font-weight: 600; }
-.feedback.wrong { color: #a3341f; }
-.summary { font-size: 1.25rem; font-weight: 600; }
+@media (max-width: 40rem) {
+  header .brand { flex-basis: 100%; }
+  .floor, .mats, .mats.flip { grid-template-columns: minmax(0, 1fr); }
+  .mats a { min-height: 8rem; }
+}

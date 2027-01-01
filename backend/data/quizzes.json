@@ -17,6 +17,42 @@
         {"id": "q3", "prompt": "Who do you bow to on \"sensei ni rei\"?", "options": ["Each other", "The front of the dojo", "The audience", "The teacher"], "answer": 3},
         {"id": "q4", "prompt": "Which phrase means \"bow to each other\"?", "options": ["shomen ni rei", "otagai ni rei", "sensei ni rei", "mokuso"], "answer": 1}
       ]
+    },
+    {
+      "lesson_id": "words-of-respect",
+      "questions": [
+        {"id": "q1", "prompt": "Which phrase means \"please teach me\"?", "options": ["osu", "onegai shimasu", "senpai", "arigato gozaimasu"], "answer": 1},
+        {"id": "q2", "prompt": "Who is the \"sensei\"?", "options": ["A beginner", "The referee", "A senior student", "The instructor"], "answer": 3},
+        {"id": "q3", "prompt": "What does \"arigato gozaimasu\" mean?", "options": ["Thank you very much", "Please teach me", "Good evening", "Get ready"], "answer": 0},
+        {"id": "q4", "prompt": "What is a \"senpai\"?", "options": ["A white belt", "The instructor", "A senior student", "A training partner"], "answer": 2}
+      ]
+    },
+    {
+      "lesson_id": "counting-to-ten",
+      "questions": [
+        {"id": "q1", "prompt": "What number is \"san\"?", "options": ["Two", "Five", "Three", "Eight"], "answer": 2},
+        {"id": "q2", "prompt": "What is \"five\" in Japanese?", "options": ["go", "roku", "ku", "ichi"], "answer": 0},
+        {"id": "q3", "prompt": "Which number comes after \"shichi\"?", "options": ["Six", "Seven", "Nine", "Eight"], "answer": 3},
+        {"id": "q4", "prompt": "What number is \"ju\"?", "options": ["Four", "Ten", "Nine", "Six"], "answer": 1}
+      ]
+    },
+    {
+      "lesson_id": "kicks-punches-blocks",
+      "questions": [
+        {"id": "q1", "prompt": "What is \"mae geri\"?", "options": ["Front kick", "Reverse punch", "Rising block", "Roundhouse kick"], "answer": 0},
+        {"id": "q2", "prompt": "Which one is a punch?", "options": ["age uke", "mawashi geri", "gedan barai", "gyaku zuki"], "answer": 3},
+        {"id": "q3", "prompt": "What is \"age uke\"?", "options": ["Downward block", "Step-in punch", "Rising block", "Front kick"], "answer": 2},
+        {"id": "q4", "prompt": "The ending \"geri\" usually tells you it is a...", "options": ["Block", "Kick", "Stance", "Punch"], "answer": 1}
+      ]
+    },
+    {
+      "lesson_id": "first-stances",
+      "questions": [
+        {"id": "q1", "prompt": "What is \"zenkutsu dachi\"?", "options": ["Back stance", "Horse riding stance", "Front stance", "Front kick"], "answer": 2},
+        {"id": "q2", "prompt": "Which one is the horse riding stance?", "options": ["kiba dachi", "kokutsu dachi", "zenkutsu dachi", "gedan barai"], "answer": 0},
+        {"id": "q3", "prompt": "What is \"kokutsu dachi\"?", "options": ["Front stance", "Back stance", "Rising block", "Horse riding stance"], "answer": 1},
+        {"id": "q4", "prompt": "The ending \"dachi\" usually tells you it is a...", "options": ["Kick", "Punch", "Block", "Stance"], "answer": 3}
+      ]
     }
   ]
 }

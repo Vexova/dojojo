@@ -3,48 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DOJO Listen</title>
+  <meta name="description" content="Record a karate command and find out what it means.">
+  <title>Listen | DOJOJO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <a class="brand" href="index.html">DOJOJO</a>
     <a href="index.html">Academy</a>
+    <a href="practice.html">Practice</a>
     <a href="listen.html" aria-current="page">Listen</a>
     <a href="review.html">Review</a>
   </header>
-  <main>
-  <h1>DOJO Listen</h1>
-  <p>Record or upload one short command.</p>
+  <main class="narrow">
+    <h1>What did they say?</h1>
+    <p>Record or upload one short command, and DOJOJO will look for its meaning.</p>
 
-  <label>
-    <input type="checkbox" id="permission">
-    Everyone in this recording has given permission.
-  </label>
-
-  <p>
-    <button id="record" disabled>Start recording</button>
-    <button id="stop" disabled>Stop</button>
-  </p>
-
-  <p>
-    <label>Or choose an audio file:
-      <input type="file" id="file" accept="audio/*" disabled>
+    <label>
+      <input type="checkbox" id="permission">
+      Everyone in this recording has given permission.
     </label>
-  </p>
 
-  <p id="status" role="status">Tick the box to begin.</p>
-  <audio id="player" controls hidden></audio>
+    <div class="recorder">
+      <div class="buttons">
+        <button id="record" disabled>Start recording</button>
+        <button id="stop" class="quiet" disabled>Stop</button>
+      </div>
+      <p>
+        <label>Or choose an audio file:
+          <input type="file" id="file" accept="audio/*" disabled>
+        </label>
+      </p>
+      <p id="status" role="status">Tick the box to begin.</p>
+      <audio id="player" controls hidden></audio>
+      <p><button id="send" disabled>Find the meaning</button></p>
+    </div>
 
-  <p><button id="send" disabled>What did they say?</button></p>
-  <p id="result" lang="ja"></p>
-
-  <p id="meaning"></p>
-  <p id="certainty"></p>
-  <p id="context"></p>
-  <div id="save"></div>
-
+    <p id="result" lang="ja"></p>
+    <p id="meaning"></p>
+    <p id="certainty"></p>
+    <p id="context"></p>
+    <div id="save"></div>
   </main>
+
+  <footer>
+    <a href="https://github.com/veda-pacharla060810/dojojo">See how DOJOJO is built</a>
+  </footer>
 
   <script src="config.js"></script>
   <script src="engine.js"></script>

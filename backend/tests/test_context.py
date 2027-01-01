@@ -29,4 +29,4 @@ def test_unknown_terms_are_guessed_from_their_ending(text, expected):
 
 
 def test_no_guess_for_unrelated_text():
-    assert describe("ありがとうございます", None) is None
+    assert describe("さようなら", None) is None

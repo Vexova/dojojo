@@ -4,6 +4,8 @@ CONTEXTS = {
     "opening_closing": "Often used when class begins or ends",
     "etiquette": "Used to show respect",
     "training": "A command used while you train",
+    "counting": "Used to count repetitions",
+    "technique": "The name of a technique",
     "kick": "Sounds like the name of a kick",
     "punch": "Sounds like the name of a punch",
     "block": "Sounds like the name of a block",

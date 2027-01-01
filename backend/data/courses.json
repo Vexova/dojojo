@@ -12,15 +12,95 @@
               "id": "start-and-stop",
               "title": "Starting, Stopping and Turning",
               "intro": "These short commands tell you when to get ready, move, stop and turn.",
-              "term_ids": ["yoi", "hajime", "yame", "mawatte"],
+              "term_ids": [
+                "yoi",
+                "hajime",
+                "yame",
+                "mawatte"
+              ],
               "tip": "If you miss a command, watch what the senior students do."
             },
             {
               "id": "opening-and-closing",
               "title": "Opening and Closing Class",
               "intro": "Many dojos begin and end class with kneeling, quiet meditation and bows.",
-              "term_ids": ["seiza", "mokuso", "rei", "shomen-ni-rei", "sensei-ni-rei", "otagai-ni-rei"],
+              "term_ids": [
+                "seiza",
+                "mokuso",
+                "rei",
+                "shomen-ni-rei",
+                "sensei-ni-rei",
+                "otagai-ni-rei"
+              ],
               "tip": "The order and the bows used vary between dojos, so follow your instructor."
+            }
+          ]
+        },
+        {
+          "id": "courtesy-and-counting",
+          "title": "Courtesy and Counting",
+          "lessons": [
+            {
+              "id": "words-of-respect",
+              "title": "Words of Respect",
+              "intro": "These words help you speak politely to your instructor and training partners.",
+              "term_ids": [
+                "onegai-shimasu",
+                "arigato-gozaimasu",
+                "osu",
+                "sensei",
+                "senpai"
+              ],
+              "tip": "Not every dojo uses osu. Listen to how others answer before you use it."
+            },
+            {
+              "id": "counting-to-ten",
+              "title": "Counting to Ten",
+              "intro": "Repetitions are often counted out loud in Japanese.",
+              "term_ids": [
+                "ichi",
+                "ni",
+                "san",
+                "shi",
+                "go",
+                "roku",
+                "shichi",
+                "hachi",
+                "ku",
+                "ju"
+              ],
+              "tip": "Four can also be yon, and seven can also be nana."
+            }
+          ]
+        },
+        {
+          "id": "first-techniques",
+          "title": "First Techniques",
+          "lessons": [
+            {
+              "id": "kicks-punches-blocks",
+              "title": "Kicks, Punches and Blocks",
+              "intro": "Learn to recognize these names. Your instructor will teach you the movements.",
+              "term_ids": [
+                "mae-geri",
+                "mawashi-geri",
+                "oi-zuki",
+                "gyaku-zuki",
+                "age-uke",
+                "gedan-barai"
+              ],
+              "tip": "Names often end with the type: geri is a kick, zuki is a punch and uke is a block."
+            },
+            {
+              "id": "first-stances",
+              "title": "First Stances",
+              "intro": "A stance is how you place your feet and balance your weight.",
+              "term_ids": [
+                "zenkutsu-dachi",
+                "kiba-dachi",
+                "kokutsu-dachi"
+              ],
+              "tip": "Stance names end in dachi. Exact foot positions vary between styles."
             }
           ]
         }

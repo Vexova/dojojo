@@ -68,3 +68,12 @@ def test_missing_answers_are_rejected():
 def test_term_ids_are_unique():
     ids = [term["id"] for term in load_json("terms.json")["terms"]]
     assert len(ids) == len(set(ids))
+
+
+def test_every_lesson_has_a_valid_quiz():
+    quizzes = {quiz["lesson_id"]: quiz for quiz in load_json("quizzes.json")["quizzes"]}
+    for course in load_json("courses.json")["courses"]:
+        for module in course["modules"]:
+            for lesson in module["lessons"]:
+                for question in quizzes[lesson["id"]]["questions"]:
+                    assert 0 <= question["answer"] < len(question["options"])

@@ -36,7 +36,7 @@ def test_near_miss_is_only_possible():
     assert result["term"]["id"] == "mokuso"
 
 
-@pytest.mark.parametrize("text", ["ありがとうございます", "あめ", "", "。"])
+@pytest.mark.parametrize("text", ["さようなら", "あめ", "", "。"])
 def test_unrelated_text_is_unknown(text):
     result = find_match(text)
     assert result["status"] == "unknown"

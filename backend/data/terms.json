@@ -3,7 +3,10 @@
     "berkeley": "https://karate.studentorg.berkeley.edu/resources/glossary",
     "stanford": "https://karate.groups.stanford.edu/resources/other-karate-terms/commands-and-phrases",
     "unc": "https://shotokankarate.web.unc.edu/terminology",
-    "kanzenki": "https://garenewing.co.uk/kanzenki/word_list.php"
+    "kanzenki": "https://garenewing.co.uk/kanzenki/word_list.php",
+    "stanford_basics": "https://web.stanford.edu/group/jkarate/glossary.html",
+    "dcu": "https://karate.redbrick.dcu.ie/terminology.html",
+    "columbia": "https://columbia.edu/cu/jka/japanese_terms.html"
   },
   "terms": [
     {"id": "seiza", "japanese": "正座", "reading": "せいざ", "romaji": "seiza", "english": "Kneel / sit formally", "context": "opening_closing", "variants": [], "sources": ["berkeley", "stanford"], "verified": false},
@@ -15,6 +18,30 @@
     {"id": "yoi", "japanese": "用意", "reading": "ようい", "romaji": "yoi", "english": "Get ready", "context": "training", "variants": ["yoh-i", "youi"], "sources": ["berkeley", "stanford"], "verified": false},
     {"id": "hajime", "japanese": "始め", "reading": "はじめ", "romaji": "hajime", "english": "Begin", "context": "training", "variants": [], "sources": ["berkeley", "stanford"], "verified": false},
     {"id": "yame", "japanese": "止め", "reading": "やめ", "romaji": "yame", "english": "Stop", "context": "training", "variants": [], "sources": ["berkeley", "stanford"], "verified": false},
-    {"id": "mawatte", "japanese": "回って", "reading": "まわって", "romaji": "mawatte", "english": "Turn around", "context": "training", "variants": ["mawate", "maware"], "sources": ["stanford", "kanzenki"], "verified": false}
+    {"id": "mawatte", "japanese": "回って", "reading": "まわって", "romaji": "mawatte", "english": "Turn around", "context": "training", "variants": ["mawate", "maware"], "sources": ["stanford", "kanzenki"], "verified": false},
+    {"id": "ichi", "japanese": "一", "reading": "いち", "romaji": "ichi", "english": "One", "context": "counting", "variants": [], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "ni", "japanese": "二", "reading": "に", "romaji": "ni", "english": "Two", "context": "counting", "variants": [], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "san", "japanese": "三", "reading": "さん", "romaji": "san", "english": "Three", "context": "counting", "variants": [], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "shi", "japanese": "四", "reading": "し", "romaji": "shi", "english": "Four", "context": "counting", "variants": ["yon", "よん"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "go", "japanese": "五", "reading": "ご", "romaji": "go", "english": "Five", "context": "counting", "variants": [], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "roku", "japanese": "六", "reading": "ろく", "romaji": "roku", "english": "Six", "context": "counting", "variants": [], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "shichi", "japanese": "七", "reading": "しち", "romaji": "shichi", "english": "Seven", "context": "counting", "variants": ["nana", "なな"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "hachi", "japanese": "八", "reading": "はち", "romaji": "hachi", "english": "Eight", "context": "counting", "variants": [], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "ku", "japanese": "九", "reading": "く", "romaji": "ku", "english": "Nine", "context": "counting", "variants": ["kyu", "きゅう"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "ju", "japanese": "十", "reading": "じゅう", "romaji": "ju", "english": "Ten", "context": "counting", "variants": ["juu"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "onegai-shimasu", "japanese": "お願いします", "reading": "おねがいします", "romaji": "onegai shimasu", "english": "Please teach me", "context": "etiquette", "variants": ["onegaishimasu"], "sources": ["stanford"], "verified": false},
+    {"id": "arigato-gozaimasu", "japanese": "ありがとうございます", "reading": "ありがとうございます", "romaji": "arigato gozaimasu", "english": "Thank you very much", "context": "etiquette", "variants": ["arigato", "ありがとう"], "sources": ["stanford"], "verified": false},
+    {"id": "osu", "japanese": "押忍", "reading": "おす", "romaji": "osu", "english": "Yes, I will do my best", "context": "etiquette", "variants": ["oss"], "sources": ["berkeley", "stanford"], "verified": false},
+    {"id": "sensei", "japanese": "先生", "reading": "せんせい", "romaji": "sensei", "english": "Instructor", "context": "etiquette", "variants": [], "sources": ["dcu"], "verified": false},
+    {"id": "senpai", "japanese": "先輩", "reading": "せんぱい", "romaji": "senpai", "english": "Senior student", "context": "etiquette", "variants": ["sempai"], "sources": ["columbia"], "verified": false},
+    {"id": "mae-geri", "japanese": "前蹴り", "reading": "まえげり", "romaji": "mae geri", "english": "Front kick", "context": "technique", "variants": ["maegeri"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "mawashi-geri", "japanese": "回し蹴り", "reading": "まわしげり", "romaji": "mawashi geri", "english": "Roundhouse kick", "context": "technique", "variants": ["mawashigeri"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "oi-zuki", "japanese": "追い突き", "reading": "おいづき", "romaji": "oi zuki", "english": "Step-in punch", "context": "technique", "variants": ["oizuki", "oi tsuki"], "sources": ["stanford_basics"], "verified": false},
+    {"id": "gyaku-zuki", "japanese": "逆突き", "reading": "ぎゃくづき", "romaji": "gyaku zuki", "english": "Reverse punch", "context": "technique", "variants": ["gyakuzuki"], "sources": ["berkeley"], "verified": false},
+    {"id": "age-uke", "japanese": "上げ受け", "reading": "あげうけ", "romaji": "age uke", "english": "Rising block", "context": "technique", "variants": ["ageuke"], "sources": ["stanford_basics"], "verified": false},
+    {"id": "gedan-barai", "japanese": "下段払い", "reading": "げだんばらい", "romaji": "gedan barai", "english": "Downward block", "context": "technique", "variants": ["gedanbarai"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "zenkutsu-dachi", "japanese": "前屈立ち", "reading": "ぜんくつだち", "romaji": "zenkutsu dachi", "english": "Front stance", "context": "technique", "variants": ["zenkutsudachi"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "kiba-dachi", "japanese": "騎馬立ち", "reading": "きばだち", "romaji": "kiba dachi", "english": "Horse riding stance", "context": "technique", "variants": ["kibadachi"], "sources": ["berkeley", "stanford_basics"], "verified": false},
+    {"id": "kokutsu-dachi", "japanese": "後屈立ち", "reading": "こうくつだち", "romaji": "kokutsu dachi", "english": "Back stance", "context": "technique", "variants": ["kokutsudachi"], "sources": ["berkeley", "kanzenki"], "verified": false}
   ]
 }
